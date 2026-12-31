@@ -13,14 +13,14 @@ Soy **Rafael Teherán García (FaelWTF)**, estudiante de Ingeniería de Software
 <table>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><img src="spomusic-logo.png" width="110" alt="Logo de SpoMusic" /></p>
+      <p align="center"><img src="spomusic-wordmark.png" width="245" alt="Logo oficial de SpoMusic" /></p>
       <h3 align="center">SpoMusic</h3>
       <p>Herramienta de audio para Windows: organiza archivos, convierte formatos y administra metadatos y carátulas.</p>
       <p><strong>Python · PyQt6 · GPL-3.0</strong><br/>Publicación de código fuente: v0.2.1.5.</p>
       <p><a href="https://github.com/fael001/SpoMusic">Código fuente</a> · <a href="https://github.com/fael001/SpoMusic/releases/tag/v0.2.1.5">Versión</a> · <a href="https://github.com/fael001/SpoMusic/issues">Reportar errores</a></p>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><img src="centro-mafia-logo.png" width="110" alt="Logo de Centro Mafia" /></p>
+      <p align="center"><img src="centro-mafia-logo.png" height="94" alt="Logo de Centro Mafia" /></p>
       <h3 align="center">Centro Mafia</h3>
       <p>Editor independiente de partidas guardadas y utilidades offline para Mafia: Definitive Edition en Windows.</p>
       <p><strong>C# · .NET 8 · MIT</strong><br/>Incluye respaldos y edición reversible.</p>

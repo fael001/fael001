@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="280" viewBox="0 0 1120 280" role="img" aria-labelledby="title desc">
+<title id="title">FaelWTF — desarrollador de software</title><desc id="desc">Portafolio de desarrollo de software, aplicaciones Windows y web.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#232038"/></linearGradient><linearGradient id="violet" x1="0" x2="1" y2="1"><stop stop-color="#956ce9"/><stop offset="1" stop-color="#d4c7ff"/></linearGradient></defs>
+<rect x="2" y="2" width="1116" height="276" rx="23" fill="url(#bg)" stroke="#404054" stroke-width="2"/>
+<path d="M44 42h95" stroke="url(#violet)" stroke-width="4" stroke-linecap="round"/>
+<text x="44" y="72" fill="#b8a6ef" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="3">PORTAFOLIO · OPEN SOURCE</text>
+<text x="40" y="155" fill="#faf8ff" font-family="Segoe UI,Arial,sans-serif" font-size="72" font-weight="700" letter-spacing="-2">FaelWTF</text>
+<text x="44" y="199" fill="#e7e4ed" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="500">Rafael Teherán García</text>
+<text x="44" y="237" fill="#b6b9c8" font-family="Segoe UI,Arial,sans-serif" font-size="19">Software engineering student · Windows &amp; web development</text>
+<g transform="translate(827 42)" stroke-linejoin="round"><rect x="0" y="0" width="248" height="194" rx="18" fill="#14151f" stroke="#504969"/><circle cx="22" cy="23" r="4" fill="#b09af0"/><circle cx="36" cy="23" r="4" fill="#605879"/><circle cx="50" cy="23" r="4" fill="#605879"/><path d="M21 46h206" stroke="#353248"/><path d="M85 79L57 105l28 26M162 79l28 26-28 26M137 73l-24 65" stroke="url(#violet)" stroke-linecap="round" stroke-width="7" fill="none"/><text x="124" y="169" text-anchor="middle" fill="#a9a3bc" font-family="Consolas,monospace" font-size="13">BUILD · TEST · IMPROVE</text></g></svg>
